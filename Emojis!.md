@@ -16,3 +16,8 @@ Here's a list of copiable image-based emojis I plan to re-use across my own GitH
 ![image](https://github.com/user-attachments/assets/6d6921f7-0955-433a-9eab-4e990d09daf7)
 ```
 
+### ![image](https://github.com/user-attachments/assets/8d6d1933-cf0c-4c67-baf4-01edbecf3057) Egghead
+```
+![image](https://github.com/user-attachments/assets/8d6d1933-cf0c-4c67-baf4-01edbecf3057)
+```
+
