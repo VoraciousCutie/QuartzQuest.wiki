@@ -4,6 +4,6 @@ Here's a list of copiable image-based emojis I plan to re-use across my own GitH
 
 ## Emoji List
 
-**Derp**
+**Derp** `![image](https://github.com/user-attachments/assets/aa2cdf49-5c05-4fc4-97ab-0e348fe23a06)`
 ![image](https://github.com/user-attachments/assets/aa2cdf49-5c05-4fc4-97ab-0e348fe23a06)
 
