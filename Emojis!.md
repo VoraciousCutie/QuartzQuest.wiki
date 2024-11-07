@@ -2,7 +2,7 @@
 
 Here's a list of copiable image-based emojis I plan to re-use across my own GitHub repo/project. Mostly this is just a place for me so I don't have to blast GitHub with storing a ton of images for me, I can just copy-paste them from here ^^
 
-<br/><br/><br/>
+<br/><br/>
 
 ## Emoji List
 
