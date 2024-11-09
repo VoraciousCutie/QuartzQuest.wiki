@@ -31,4 +31,9 @@ Here's a list of copiable image-based emojis I plan to re-use across my own GitH
 ![image](https://github.com/user-attachments/assets/c88eb36c-85e0-4d45-88d3-eef880dae52f)
 ```
 
+### ![image](https://github.com/user-attachments/assets/3dc4271e-d1f1-4394-b8ce-fde22e522071) Based
+```
+![image](https://github.com/user-attachments/assets/3dc4271e-d1f1-4394-b8ce-fde22e522071)
+```
+
 
